@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "agentic-demos"
+version = "0.1.0"
+description = "Demos de agentes con memoria usando Groq"
+authors = ["Fran"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+groq = "*"
+python-dotenv = "*"
+ipykernel = "*"
+duckduckgo-search = "^8.1.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

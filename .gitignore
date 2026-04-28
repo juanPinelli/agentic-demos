@@ -1,0 +1,46 @@
+# Secrets & environment variables
+.env
+.env.local
+.env.*.local
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Runtime / generated data
+long_term_memory.json
+
+# Claude Code local settings (user-specific permissions)
+.claude/settings.local.json
+
+# Personal notes
+project_notes.txt
+
+# Distribution / build
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Type checkers & linters
+.mypy_cache/
+.ruff_cache/
+.pytype/
+
+# OS
+.DS_Store
+Thumbs.db
